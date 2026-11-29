@@ -1,14 +1,42 @@
 {
-  "generatedAt": "2026-11-29T13:17:49.420Z",
-  "nextUpdateAt": "2026-11-29T15:17:49.420Z",
+  "generatedAt": "2026-11-29T21:45:40.854Z",
+  "nextUpdateAt": "2026-11-29T23:45:40.854Z",
   "today": "Sunday, 29 November 2026",
   "stats": {
     "industryTotal": 6,
-    "techTotal": 11,
+    "techTotal": 9,
     "learnTotal": 6,
     "windowHours": 48
   },
   "industry": [
+    {
+      "id": "Mercom India-1795988375026-0",
+      "fetchedAt": "2026-11-29T21:39:35.026Z",
+      "headline": "Rooftop Solar Helps Pune Bearings Maker Lower Electricity Costs",
+      "summary": "Maharashtra’s high electricity tariffs for commercial and industrial (C&#038;I) consumers in India make solar an attractive option for businesses. Rooftop solar remains one of the simplest solutions for businesses looking to reduce operational expend",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/rooftop-solar-helps-pune-bearings-maker-lower-electricity-costs",
+      "searchQuery": "Rooftop Solar Helps Pune Bearings Maker Lower Elec 2026",
+      "category": "Rooftop Solar",
+      "region": "India",
+      "timeAgo": "2d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Mercom India-1795988375026-1",
+      "fetchedAt": "2026-11-29T21:39:35.026Z",
+      "headline": "Roofsol Energy Secures ₹2.5 Billion in Funding for Battery Storage",
+      "summary": "Maharashtra-based rooftop solar engineering, procurement, and construction services provider Roofsol Energy has secured ₹2.5 billion (~$27.03 million) in funding from Aseem Infrastructure Finance to develop battery energy storage projects in India.",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/roofsol-energy-secures-₹2-5-billion-in-funding-for-battery-storage",
+      "searchQuery": "Roofsol Energy Secures ₹2.5 Billion in Funding for 2026",
+      "category": "Green Finance",
+      "region": "India",
+      "timeAgo": "2d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Mercom India-1795957901776-2",
       "fetchedAt": "2026-11-29T13:11:41.776Z",
@@ -64,34 +92,6 @@
       "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article — AI summarised only"
-    },
-    {
-      "id": "Mercom India-1795813354138-0",
-      "fetchedAt": "2026-11-27T21:02:34.138Z",
-      "headline": "Rooftop Solar Helps Pune Bearings Maker Lower Electricity Costs",
-      "summary": "Maharashtra’s high electricity tariffs for commercial and industrial (C&#038;I) consumers in India make solar an attractive option for businesses. Rooftop solar remains one of the simplest solutions for businesses looking to reduce operational expend",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/rooftop-solar-helps-pune-bearings-maker-lower-electricity-costs",
-      "searchQuery": "Rooftop Solar Helps Pune Bearings Maker Lower Elec 2026",
-      "category": "Rooftop Solar",
-      "region": "India",
-      "timeAgo": "3h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1795813354138-1",
-      "fetchedAt": "2026-11-27T21:02:34.138Z",
-      "headline": "Roofsol Energy Secures ₹2.5 Billion in Funding for Battery Storage",
-      "summary": "Maharashtra-based rooftop solar engineering, procurement, and construction services provider Roofsol Energy has secured ₹2.5 billion (~$27.03 million) in funding from Aseem Infrastructure Finance to develop battery energy storage projects in India.",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/roofsol-energy-secures-₹2-5-billion-in-funding-for-battery-storage",
-      "searchQuery": "Roofsol Energy Secures ₹2.5 Billion in Funding for 2026",
-      "category": "Green Finance",
-      "region": "India",
-      "timeAgo": "4h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
     }
   ],
   "tech": [
@@ -216,34 +216,6 @@
       "url": "https://www.solarpowerworldonline.com/2026/11/top-rack-technology-brings-mounting-innovation-to-re-2026/",
       "searchQuery": "Six new ways to simplify solar installs: Top Rack  2026",
       "category": "Project Commission",
-      "region": "Global",
-      "timeAgo": "This week",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "CleanTechnica-1795813476450-0",
-      "fetchedAt": "2026-11-27T21:04:36.450Z",
-      "headline": "The Proof Is In The Lettuce: Perovskite Makes Things Grow Better",
-      "summary": "Greenhouse lettuce thrives under natural sunlight filtered through specialized glass from the perovskite solar startup UbiQD, while conserving water resources, too. The post The Proof Is In The Lettuce: Perovskite Makes Things Grow Better appeared fi",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/11/27/perovskite-solar-quantum-dots-lettuce-water-conservation-ubiqd/",
-      "searchQuery": "The Proof Is In The Lettuce: Perovskite Makes Thin 2026",
-      "category": "Solar Tech",
-      "region": "Global",
-      "timeAgo": "5h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1795813476450-5",
-      "fetchedAt": "2026-11-27T21:04:36.450Z",
-      "headline": "SolarEdge unveils U.S.-made optimizer for C&#038;I solar",
-      "summary": "SolarEdge’s new Duo Power Optimizer promises to simplify commercial and industrial solar installations with 50% fewer optimizer units, independent module-level power tracking, and enhanced safety features. The commercial and industrial (C&#38;I) sola",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/11/solaredge-unveils-u-s-made-optimizer-for-ci-solar/",
-      "searchQuery": "SolarEdge unveils U.S.-made optimizer for C&#038;I 2026",
-      "category": "Policy Update",
       "region": "Global",
       "timeAgo": "This week",
       "validity": 9,
