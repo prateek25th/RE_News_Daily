@@ -1,14 +1,42 @@
 {
-  "generatedAt": "2026-11-30T15:23:33.044Z",
-  "nextUpdateAt": "2026-11-30T17:23:33.044Z",
-  "today": "Monday, 30 November 2026",
+  "generatedAt": "2026-12-01T06:44:41.170Z",
+  "nextUpdateAt": "2026-12-01T08:44:41.170Z",
+  "today": "Tuesday, 1 December 2026",
   "stats": {
-    "industryTotal": 12,
-    "techTotal": 6,
+    "industryTotal": 14,
+    "techTotal": 9,
     "learnTotal": 6,
     "windowHours": 48
   },
   "industry": [
+    {
+      "id": "Mercom India-1796107182408-0",
+      "fetchedAt": "2026-12-01T06:39:42.408Z",
+      "headline": "Daily News Wrap-Up: Solar Module Capacity Under ALMM Hits 231 GW",
+      "summary": "The Ministry of New and Renewable Energy added 5,707 MW of solar module manufacturing capacity to the Approved List of Models and Manufacturers (ALMM) List-I, taking the cumulative enlisted capacity to 231.2 GW.",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/daily-news-wrap-up-solar-module-capacity-under-almm-hits-231-gw",
+      "searchQuery": "Daily News Wrap-Up: Solar Module Capacity Under AL 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "Just now",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Mercom India-1796107182409-1",
+      "fetchedAt": "2026-12-01T06:39:42.409Z",
+      "headline": "India’s Solar Imports Fall Nearly 60% QoQ in Q3 2026",
+      "summary": "India’s solar cell and module imports declined sharply in the third quarter (Q3) of 2026, the first full quarter following the implementation of List II of the Approved List of Models and Manufacturers (ALMM) for solar cells on June 1, 2026.",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/indias-solar-imports-fall-nearly-60-qoq-in-q3-2026",
+      "searchQuery": "India’s Solar Imports Fall Nearly 60% QoQ in Q3 20 2026",
+      "category": "Manufacturing",
+      "region": "India",
+      "timeAgo": "Just now",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Mercom India-1796051589641-0",
       "fetchedAt": "2026-11-30T15:13:09.641Z",
@@ -179,6 +207,48 @@
     }
   ],
   "tech": [
+    {
+      "id": "PV Magazine-1796107278427-0",
+      "fetchedAt": "2026-12-01T06:41:18.427Z",
+      "headline": "Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency",
+      "summary": "An international research team has developed a flexible perovskite-CIGS tandem solar cell based on a novel molecular interlayer that improves charge extraction and reduces recombination losses. The device achieved a certified efficiency of 27.58% and",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/01/flexible-perovskite-cigs-tandem-solar-cell-achieves-28-21-efficiency/",
+      "searchQuery": "Flexible perovskite-CIGS tandem solar cell achieve 2026",
+      "category": "Solar Tech",
+      "region": "Global",
+      "timeAgo": "13m ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Electrek-1796107278427-2",
+      "fetchedAt": "2026-12-01T06:41:18.427Z",
+      "headline": "Electrify America is gearing up for 800 kW EV charging",
+      "summary": "Electrify America announced today that it plans to pilot DC fast chargers capable of delivering up to 800 kW in 2027, build larger charging stations, and continue adding Tesla-style NACS plugs to its existing chargers. more…",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
+      "searchQuery": "Electrify America is gearing up for 800 kW EV char 2026",
+      "category": "EV Technology",
+      "region": "Global",
+      "timeAgo": "12h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Solar Power World-1796107278427-3",
+      "fetchedAt": "2026-12-01T06:41:18.427Z",
+      "headline": "2026 Rising Star: Brett Henderson, CEO &#038; Co-founder of SPR",
+      "summary": "Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of our Rising Star profiles here. Solar photovoltaic te",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-brett-henderson-spr/",
+      "searchQuery": "2026 Rising Star: Brett Henderson, CEO &#038; Co-f 2026",
+      "category": "Leadership Change",
+      "region": "Global",
+      "timeAgo": "10h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "PV Magazine-1796051855640-0",
       "fetchedAt": "2026-11-30T15:17:35.640Z",
