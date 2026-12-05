@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T10:44:14.047Z",
-  "nextUpdateAt": "2026-12-05T12:44:14.047Z",
+  "generatedAt": "2026-12-05T20:32:12.098Z",
+  "nextUpdateAt": "2026-12-05T22:32:12.098Z",
   "today": "Saturday, 5 December 2026",
   "stats": {
     "industryTotal": 10,
-    "techTotal": 16,
+    "techTotal": 17,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -151,6 +151,20 @@
     }
   ],
   "tech": [
+    {
+      "id": "Solar Power World-1796502160908-5",
+      "fetchedAt": "2026-12-05T20:22:40.908Z",
+      "headline": "2026 Rising Star: Brett Henderson, CEO &#038; Co-founder of SPR",
+      "summary": "Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of our Rising Star profiles here. Solar photovoltaic te",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-brett-henderson-spr/",
+      "searchQuery": "2026 Rising Star: Brett Henderson, CEO &#038; Co-f 2026",
+      "category": "Leadership Change",
+      "region": "Global",
+      "timeAgo": "5d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "CleanTechnica-1796466797868-0",
       "fetchedAt": "2026-12-05T10:33:17.868Z",
