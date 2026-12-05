@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T17:04:02.716Z",
-  "nextUpdateAt": "2026-12-04T19:04:02.716Z",
-  "today": "Friday, 4 December 2026",
+  "generatedAt": "2026-12-05T00:58:51.790Z",
+  "nextUpdateAt": "2026-12-05T02:58:51.790Z",
+  "today": "Saturday, 5 December 2026",
   "stats": {
     "industryTotal": 16,
-    "techTotal": 16,
+    "techTotal": 18,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -235,6 +235,34 @@
     }
   ],
   "tech": [
+    {
+      "id": "PV Magazine-1796431917529-4",
+      "fetchedAt": "2026-12-05T00:51:57.529Z",
+      "headline": "Researchers use historical cloud patterns to improve solar forecasting",
+      "summary": "Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and tropical climates. The post Res",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
+      "searchQuery": "Researchers use historical cloud patterns to impro 2026",
+      "category": "Solar Tech",
+      "region": "Global",
+      "timeAgo": "14h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Electrek-1796431917529-5",
+      "fetchedAt": "2026-12-05T00:51:57.529Z",
+      "headline": "Colorado’s largest solar farm is now online",
+      "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+      "searchQuery": "Colorado’s largest solar farm is now online 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "2h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "CleanTechnica-1796403469958-0",
       "fetchedAt": "2026-12-04T16:57:49.958Z",
