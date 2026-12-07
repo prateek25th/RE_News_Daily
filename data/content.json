@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T21:54:20.006Z",
-  "nextUpdateAt": "2026-12-06T23:54:20.006Z",
-  "today": "Sunday, 6 December 2026",
+  "generatedAt": "2026-12-07T03:26:45.553Z",
+  "nextUpdateAt": "2026-12-07T05:26:45.553Z",
+  "today": "Monday, 7 December 2026",
   "stats": {
     "industryTotal": 6,
     "techTotal": 7,
@@ -96,6 +96,34 @@
   ],
   "tech": [
     {
+      "id": "Electrek-1796613641510-3",
+      "fetchedAt": "2026-12-07T03:20:41.510Z",
+      "headline": "New GM patent extends winter range by using brakes to heat the cabin",
+      "summary": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that range loss by harnessing the heat generated during b",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+      "searchQuery": "New GM patent extends winter range by using brakes 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "2h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "PV Tech-1796613641510-5",
+      "fetchedAt": "2026-12-07T03:20:41.510Z",
+      "headline": "Hail-hardened modules – promise, limitation and the procurement gap",
+      "summary": "Tracker stow technology and resilient hardware have emerged as the solar industry’s main solutions to hail damage. Michael Perron examines the economic decisions behind choosing what combination of module durability and tracker capability offers the ",
+      "source": "PV Tech",
+      "url": "https://www.pv-tech.org/hail-resilience-pv-module-tracker-combination/",
+      "searchQuery": "Hail-hardened modules – promise, limitation and th 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "2d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "Solar Power World-1796502160908-5",
       "fetchedAt": "2026-12-05T20:22:40.908Z",
       "headline": "2026 Rising Star: Brett Henderson, CEO &#038; Co-founder of SPR",
@@ -162,34 +190,6 @@
       "category": "Policy Update",
       "region": "Global",
       "timeAgo": "5h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1796431917529-4",
-      "fetchedAt": "2026-12-05T00:51:57.529Z",
-      "headline": "Researchers use historical cloud patterns to improve solar forecasting",
-      "summary": "Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and tropical climates. The post Res",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
-      "searchQuery": "Researchers use historical cloud patterns to impro 2026",
-      "category": "Solar Tech",
-      "region": "Global",
-      "timeAgo": "14h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Electrek-1796431917529-5",
-      "fetchedAt": "2026-12-05T00:51:57.529Z",
-      "headline": "Colorado’s largest solar farm is now online",
-      "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
-      "searchQuery": "Colorado’s largest solar farm is now online 2026",
-      "category": "Policy Update",
-      "region": "Global",
-      "timeAgo": "2h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
