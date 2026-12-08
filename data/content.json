@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T15:19:38.873Z",
-  "nextUpdateAt": "2026-12-07T17:19:38.873Z",
-  "today": "Monday, 7 December 2026",
+  "generatedAt": "2026-12-08T05:10:26.332Z",
+  "nextUpdateAt": "2026-12-08T07:10:26.332Z",
+  "today": "Tuesday, 8 December 2026",
   "stats": {
     "industryTotal": 12,
-    "techTotal": 5,
+    "techTotal": 7,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -180,6 +180,48 @@
   ],
   "tech": [
     {
+      "id": "Solar Power World-1796705921476-2",
+      "fetchedAt": "2026-12-08T04:58:41.476Z",
+      "headline": "Brett Henderson named 2026 Rising Star for SPR leadership",
+      "summary": "Solar Power World profiles Brett Henderson, CEO and co-founder of SPR, as a 2026 Rising Star recognizing his contributions to advancing the solar industry and inspiring workforce development. The annual award highlights photovoltaic technology's non-extractive, clean energy advantages over fossil fuels while celebrating emerging industry leaders.",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-brett-henderson-spr/",
+      "searchQuery": "2026 Rising Star: Brett Henderson, CEO &#038; Co-f 2026",
+      "category": "Leadership Change",
+      "region": "US",
+      "timeAgo": "This week",
+      "validity": 9,
+      "validityReason": "Real article — AI summarised only"
+    },
+    {
+      "id": "PV Tech-1796705921476-3",
+      "fetchedAt": "2026-12-08T04:58:41.476Z",
+      "headline": "Global Solar Council urges legislative unity for 33TW agrivoltaics",
+      "summary": "Global Solar Council calls for legislative unity to unlock a 33 TW agrivoltaics opportunity, stating millions of farmers worldwide could achieve greater revenues and financial stability by incorporating solar arrays on agricultural land. The new position paper emphasizes policy alignment is needed to scale deployment and deliver widespread rural economic benefits.",
+      "source": "PV Tech",
+      "url": "https://www.pv-tech.org/global-solar-council-urges-legislative-unity-33tw-agrivoltaics-opportunity/",
+      "searchQuery": "Global Solar Council calls for legislative unity o 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "12h ago",
+      "validity": 9,
+      "validityReason": "Real article — AI summarised only"
+    },
+    {
+      "id": "PV Tech-1796705921476-4",
+      "fetchedAt": "2026-12-08T04:58:41.476Z",
+      "headline": "JA and GCL launch perovskite solar modules into space",
+      "summary": "Chinese solar manufacturers JA and GCL Perovskite launched silicon and perovskite solar PV modules to space last week aboard a Kuaizhou-11 rocket, marking the first orbital test of perovskite technology in the space environment for both companies. The mission aims to evaluate performance and durability under extreme space conditions.",
+      "source": "PV Tech",
+      "url": "https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/",
+      "searchQuery": "JA, GCL launch silicon and perovskite solar module 2026",
+      "category": "Solar Tech",
+      "region": "Asia",
+      "timeAgo": "13h ago",
+      "validity": 9,
+      "validityReason": "Real article — AI summarised only"
+    },
+    {
       "id": "PV Magazine-1796656031746-0",
       "fetchedAt": "2026-12-07T15:07:11.746Z",
       "headline": "Agrivoltaics could generate 32.8 TW using 1% of global agricultural land",
@@ -232,20 +274,6 @@
       "category": "Policy Update",
       "region": "Global",
       "timeAgo": "2d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1796502160908-5",
-      "fetchedAt": "2026-12-05T20:22:40.908Z",
-      "headline": "2026 Rising Star: Brett Henderson, CEO &#038; Co-founder of SPR",
-      "summary": "Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of our Rising Star profiles here. Solar photovoltaic te",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-brett-henderson-spr/",
-      "searchQuery": "2026 Rising Star: Brett Henderson, CEO &#038; Co-f 2026",
-      "category": "Leadership Change",
-      "region": "Global",
-      "timeAgo": "5d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
