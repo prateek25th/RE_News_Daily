@@ -1,14 +1,28 @@
 {
-  "generatedAt": "2026-12-17T13:00:47.123Z",
-  "nextUpdateAt": "2026-12-17T15:00:47.123Z",
+  "generatedAt": "2026-12-17T19:15:28.348Z",
+  "nextUpdateAt": "2026-12-17T21:15:28.348Z",
   "today": "Thursday, 17 December 2026",
   "stats": {
-    "industryTotal": 18,
+    "industryTotal": 19,
     "techTotal": 13,
     "learnTotal": 6,
     "windowHours": 48
   },
   "industry": [
+    {
+      "id": "Mercom India-1797533968612-0",
+      "fetchedAt": "2026-12-17T18:59:28.612Z",
+      "headline": "Arevon Secures $566 Million for Energy Storage Project in California",
+      "summary": "U.S.-based energy developer, owner, and operator Arevon Energy has closed approximately $566 million in financing for its&#8230;",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/arevon-secures-566-million-for-energy-storage-project-in-california",
+      "searchQuery": "Arevon Secures $566 Million for Energy Storage Pro 2026",
+      "category": "Energy Storage",
+      "region": "US",
+      "timeAgo": "Just now",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Mercom India-1797511759334-0",
       "fetchedAt": "2026-12-17T12:49:19.334Z",
