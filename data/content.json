@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T17:09:13.261Z",
-  "nextUpdateAt": "2026-12-16T19:09:13.261Z",
+  "generatedAt": "2026-12-17T00:08:22.836Z",
+  "nextUpdateAt": "2026-12-17T02:08:22.836Z",
   "today": "Wednesday, 16 December 2026",
   "stats": {
     "industryTotal": 18,
-    "techTotal": 10,
+    "techTotal": 11,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -263,6 +263,20 @@
     }
   ],
   "tech": [
+    {
+      "id": "CleanTechnica-1797465550435-0",
+      "fetchedAt": "2026-12-16T23:59:10.435Z",
+      "headline": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
+      "summary": "Norway offered Vireon more than €10 million to build four hydrogen truck refuelling stations on the routes between Oslo and Trondheim. The company announced the awards in February 2025, then declined them in April. Six earlier Enova-backed station pr",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships/",
+      "searchQuery": "Norway Stopped Funding Hydrogen Truck Stations. It 2026",
+      "category": "Green Finance",
+      "region": "Global",
+      "timeAgo": "6h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "PV Magazine-1797440651617-0",
       "fetchedAt": "2026-12-16T17:04:11.617Z",
