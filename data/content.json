@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T00:08:22.836Z",
-  "nextUpdateAt": "2026-12-17T02:08:22.836Z",
-  "today": "Wednesday, 16 December 2026",
+  "generatedAt": "2026-12-17T05:50:02.478Z",
+  "nextUpdateAt": "2026-12-17T07:50:02.478Z",
+  "today": "Thursday, 17 December 2026",
   "stats": {
     "industryTotal": 18,
-    "techTotal": 11,
+    "techTotal": 12,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -263,6 +263,20 @@
     }
   ],
   "tech": [
+    {
+      "id": "PV Magazine-1797486205784-1",
+      "fetchedAt": "2026-12-17T05:43:25.784Z",
+      "headline": "The localization paradox",
+      "summary": "China’s proposed controls on exports of advanced solar manufacturing technology could slow overseas competitors, while complicating the expansion of its own global industry. Vincent Shaw reports from Shanghai. The post The localization paradox appear",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/17/the-localization-paradox/",
+      "searchQuery": "The localization paradox 2026",
+      "category": "Policy Update",
+      "region": "Asia",
+      "timeAgo": "43m ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "CleanTechnica-1797465550435-0",
       "fetchedAt": "2026-12-16T23:59:10.435Z",
