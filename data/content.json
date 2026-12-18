@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T23:42:30.625Z",
-  "nextUpdateAt": "2026-12-18T01:42:30.625Z",
-  "today": "Thursday, 17 December 2026",
+  "generatedAt": "2026-12-18T05:11:21.701Z",
+  "nextUpdateAt": "2026-12-18T07:11:21.702Z",
+  "today": "Friday, 18 December 2026",
   "stats": {
     "industryTotal": 19,
-    "techTotal": 13,
+    "techTotal": 14,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -277,6 +277,20 @@
     }
   ],
   "tech": [
+    {
+      "id": "CleanTechnica-1797570407332-0",
+      "fetchedAt": "2026-12-18T05:06:47.332Z",
+      "headline": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by ",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+      "searchQuery": "New Report: Clean Energy Projects Will Provide $75 2026",
+      "category": "Policy Update",
+      "region": "US",
+      "timeAgo": "4h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "PV Magazine-1797511876426-0",
       "fetchedAt": "2026-12-17T12:51:16.426Z",
