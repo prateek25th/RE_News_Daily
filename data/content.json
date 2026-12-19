@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T05:05:59.284Z",
-  "nextUpdateAt": "2026-12-19T07:05:59.284Z",
+  "generatedAt": "2026-12-19T11:59:15.739Z",
+  "nextUpdateAt": "2026-12-19T13:59:15.739Z",
   "today": "Saturday, 19 December 2026",
   "stats": {
     "industryTotal": 16,
-    "techTotal": 11,
+    "techTotal": 12,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -236,6 +236,34 @@
   ],
   "tech": [
     {
+      "id": "PV Magazine-1797681148738-1",
+      "fetchedAt": "2026-12-19T11:52:28.738Z",
+      "headline": "New metric assesses pole-mounted solar performance based on footprint",
+      "summary": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/",
+      "searchQuery": "New metric assesses pole-mounted solar performance 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "2h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "PV Magazine-1797681148738-2",
+      "fetchedAt": "2026-12-19T11:52:28.738Z",
+      "headline": "Storage takes center stage in Italy",
+      "summary": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national l",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
+      "searchQuery": "Storage takes center stage in Italy 2026",
+      "category": "Energy Storage",
+      "region": "Europe",
+      "timeAgo": "6h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "CleanTechnica-1797619727462-0",
       "fetchedAt": "2026-12-18T18:48:47.462Z",
       "headline": "Google&#8217;s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First.",
@@ -372,20 +400,6 @@
       "category": "Manufacturing",
       "region": "Global",
       "timeAgo": "23h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1797486205784-1",
-      "fetchedAt": "2026-12-17T05:43:25.784Z",
-      "headline": "The localization paradox",
-      "summary": "China’s proposed controls on exports of advanced solar manufacturing technology could slow overseas competitors, while complicating the expansion of its own global industry. Vincent Shaw reports from Shanghai. The post The localization paradox appear",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/17/the-localization-paradox/",
-      "searchQuery": "The localization paradox 2026",
-      "category": "Policy Update",
-      "region": "Asia",
-      "timeAgo": "43m ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
