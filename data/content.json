@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T00:50:36.330Z",
-  "nextUpdateAt": "2026-12-20T02:50:36.330Z",
+  "generatedAt": "2026-12-20T08:05:52.993Z",
+  "nextUpdateAt": "2026-12-20T10:05:52.993Z",
   "today": "Sunday, 20 December 2026",
   "stats": {
     "industryTotal": 9,
-    "techTotal": 10,
+    "techTotal": 9,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -260,20 +260,6 @@
       "category": "Project Commission",
       "region": "Global",
       "timeAgo": "4d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "CleanTechnica-1797570407332-0",
-      "fetchedAt": "2026-12-18T05:06:47.332Z",
-      "headline": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by ",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-      "searchQuery": "New Report: Clean Energy Projects Will Provide $75 2026",
-      "category": "Policy Update",
-      "region": "US",
-      "timeAgo": "4h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
