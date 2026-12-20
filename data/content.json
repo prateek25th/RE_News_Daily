@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T20:09:46.449Z",
-  "nextUpdateAt": "2026-12-20T22:09:46.449Z",
+  "generatedAt": "2026-12-20T23:23:51.911Z",
+  "nextUpdateAt": "2026-12-21T01:23:51.911Z",
   "today": "Sunday, 20 December 2026",
   "stats": {
     "industryTotal": 6,
-    "techTotal": 6,
+    "techTotal": 7,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -95,6 +95,20 @@
     }
   ],
   "tech": [
+    {
+      "id": "Solar Power World-1797808950629-3",
+      "fetchedAt": "2026-12-20T23:22:30.629Z",
+      "headline": "Printable solar film breakthrough could unlock new markets",
+      "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional p",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets/",
+      "searchQuery": "Printable solar film breakthrough could unlock new 2026",
+      "category": "Solar Tech",
+      "region": "Global",
+      "timeAgo": "2h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Solar Power World-1797776683815-3",
       "fetchedAt": "2026-12-20T14:24:43.815Z",
