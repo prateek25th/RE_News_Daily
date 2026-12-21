@@ -1,14 +1,28 @@
 {
-  "generatedAt": "2026-12-20T23:23:51.911Z",
-  "nextUpdateAt": "2026-12-21T01:23:51.911Z",
-  "today": "Sunday, 20 December 2026",
+  "generatedAt": "2026-12-21T05:25:42.721Z",
+  "nextUpdateAt": "2026-12-21T07:25:42.721Z",
+  "today": "Monday, 21 December 2026",
   "stats": {
-    "industryTotal": 6,
+    "industryTotal": 7,
     "techTotal": 7,
     "learnTotal": 6,
     "windowHours": 48
   },
   "industry": [
+    {
+      "id": "Mercom India-1797830049885-0",
+      "fetchedAt": "2026-12-21T05:14:09.885Z",
+      "headline": "Proposed ALMM Mandate for Solar Inverters Could Raise Project Costs",
+      "summary": "The Ministry of New and Renewable Energy’s (MNRE) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic manufacturing ecosystem and improve grid security.",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/proposed-almm-mandate-solar-inverters-could-raise-project-costs",
+      "searchQuery": "Proposed ALMM Mandate for Solar Inverters Could Ra 2026",
+      "category": "Policy Update",
+      "region": "India",
+      "timeAgo": "Just now",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Mercom India-1797796719485-0",
       "fetchedAt": "2026-12-20T19:58:39.485Z",
