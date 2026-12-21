@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T15:18:25.575Z",
-  "nextUpdateAt": "2026-12-21T17:18:25.575Z",
+  "generatedAt": "2026-12-21T23:10:07.319Z",
+  "nextUpdateAt": "2026-12-22T01:10:07.319Z",
   "today": "Monday, 21 December 2026",
   "stats": {
     "industryTotal": 13,
@@ -194,6 +194,48 @@
   ],
   "tech": [
     {
+      "id": "CleanTechnica-1797894109275-0",
+      "fetchedAt": "2026-12-21T23:01:49.275Z",
+      "headline": "Recyclable Plastics From Carbon Dioxide Are Scientists&#8217; Christmas Present To The World",
+      "summary": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/",
+      "searchQuery": "Recyclable Plastics From Carbon Dioxide Are Scient 2026",
+      "category": "Solar Tech",
+      "region": "Global",
+      "timeAgo": "2h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Solar Power World-1797894109276-3",
+      "fetchedAt": "2026-12-21T23:01:49.276Z",
+      "headline": "Arevon brings utility-scale solar facility online in Illinois",
+      "summary": "This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County will generate enough electricity to power more than 2",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois/",
+      "searchQuery": "Arevon brings utility-scale solar facility online  2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "This week",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Solar Power World-1797894109276-4",
+      "fetchedAt": "2026-12-21T23:01:49.276Z",
+      "headline": "intellirent announces DFW headquarters and service center",
+      "summary": "intellirent, a provider of electrical test equipment rentals and managed services, announced its new Dallas-Fort Worth headquarters and corporate service center will open January 1st, 2027. The new facility, located at the intersection of Dallas-Fort",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/intellirent-announces-dfw-headquarters-and-service-center/",
+      "searchQuery": "intellirent announces DFW headquarters and service 2026",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "This week",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "Solar Power World-1797865278828-5",
       "fetchedAt": "2026-12-21T15:01:18.828Z",
       "headline": "New solar certification options emerge for the U.S. market",
@@ -232,48 +274,6 @@
       "category": "Project Commission",
       "region": "Global",
       "timeAgo": "6d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "CleanTechnica-1797699596160-0",
-      "fetchedAt": "2026-12-19T16:59:56.160Z",
-      "headline": "Diptyque Is Just The Tip Of The Wind Power Iceberg",
-      "summary": "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships. The post Diptyque Is Just The Tip Of The Wind Power Iceberg appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/",
-      "searchQuery": "Diptyque Is Just The Tip Of The Wind Power Iceberg 2026",
-      "category": "Policy Update",
-      "region": "Global",
-      "timeAgo": "1h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1797699596160-4",
-      "fetchedAt": "2026-12-19T16:59:56.160Z",
-      "headline": "Arevon brings utility-scale solar facility online in Illinois",
-      "summary": "This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County will generate enough electricity to power more than 2",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois/",
-      "searchQuery": "Arevon brings utility-scale solar facility online  2026",
-      "category": "Policy Update",
-      "region": "Global",
-      "timeAgo": "This week",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1797699596160-5",
-      "fetchedAt": "2026-12-19T16:59:56.160Z",
-      "headline": "intellirent announces DFW headquarters and service center",
-      "summary": "intellirent, a provider of electrical test equipment rentals and managed services, announced its new Dallas-Fort Worth headquarters and corporate service center will open January 1st, 2027. The new facility, located at the intersection of Dallas-Fort",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/12/intellirent-announces-dfw-headquarters-and-service-center/",
-      "searchQuery": "intellirent announces DFW headquarters and service 2026",
-      "category": "Policy Update",
-      "region": "Global",
-      "timeAgo": "This week",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
