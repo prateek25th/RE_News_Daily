@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T15:56:47.550Z",
-  "nextUpdateAt": "2026-12-22T17:56:47.550Z",
+  "generatedAt": "2026-12-22T21:32:59.464Z",
+  "nextUpdateAt": "2026-12-22T23:32:59.464Z",
   "today": "Tuesday, 22 December 2026",
   "stats": {
-    "industryTotal": 21,
+    "industryTotal": 18,
     "techTotal": 8,
     "learnTotal": 6,
     "windowHours": 48
@@ -258,48 +258,6 @@
       "category": "Policy Update",
       "region": "India",
       "timeAgo": "Just now",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1797796719485-0",
-      "fetchedAt": "2026-12-20T19:58:39.485Z",
-      "headline": "Dynolt Raises $5 Million for R&D in EV Charging, Storage Power Conversion",
-      "summary": "Bengaluru-based power electronics startup Dynolt has raised $5 million (~₹461.32 million) in a Pre-Series A funding round led by Transition VC. It plans to use the fresh capital for expand its research and development (R&#038;D) capabilities for powe",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/dynolt-raises-5-million-for-rd-ev-charging-storage-power-conversion",
-      "searchQuery": "Dynolt Raises $5 Million for R&D in EV Charging, S 2026",
-      "category": "Energy Storage",
-      "region": "Global",
-      "timeAgo": "2d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1797796719486-1",
-      "fetchedAt": "2026-12-20T19:58:39.486Z",
-      "headline": "Tamil Nadu Adopts Tariffs for 270 MW of Round-the-Clock Renewable Power",
-      "summary": "Listen to this article The Tamil Nadu Electricity Regulatory Commission (TNERC) has adopted tariffs of ₹5.06 (~$0.056)/kWh for 120 MW and ₹5.07 (~$0.056)/kWh for 150",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/tamil-nadu-adopts-tariffs-for-270-mw-of-round-the-clock-renewable-power",
-      "searchQuery": "Tamil Nadu Adopts Tariffs for 270 MW of Round-the- 2026",
-      "category": "Project Commission",
-      "region": "India",
-      "timeAgo": "2d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1797796719486-2",
-      "fetchedAt": "2026-12-20T19:58:39.486Z",
-      "headline": "Military Engineer Services Floats O&M Tender for Solar Projects in Chennai",
-      "summary": "The Military Engineer Services (MES) has invited bids for comprehensive operation and maintenance (O&#038;M) of solar power projects at two of its facilities in Chennai, Tamil Nadu.",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/military-engineer-services-floats-om-tender-for-solar-projects-in-chennai",
-      "searchQuery": "Military Engineer Services Floats O&M Tender for S 2026",
-      "category": "Solar Tender",
-      "region": "India",
-      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
