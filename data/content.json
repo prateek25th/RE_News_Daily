@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T21:32:59.464Z",
-  "nextUpdateAt": "2026-12-22T23:32:59.464Z",
-  "today": "Tuesday, 22 December 2026",
+  "generatedAt": "2026-12-23T02:19:48.978Z",
+  "nextUpdateAt": "2026-12-23T04:19:48.978Z",
+  "today": "Wednesday, 23 December 2026",
   "stats": {
     "industryTotal": 18,
-    "techTotal": 8,
+    "techTotal": 10,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -264,6 +264,48 @@
   ],
   "tech": [
     {
+      "id": "Electrek-1797991822104-2",
+      "fetchedAt": "2026-12-23T02:10:22.104Z",
+      "headline": "US clean energy investment plans blew past 2025’s total in just 9 months",
+      "summary": "US clean energy companies announced 80% more investment in the first nine months of 2026 than they did in all of 2025. And they’re canceling a lot fewer projects, too. more…",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
+      "searchQuery": "US clean energy investment plans blew past 2025’s  2026",
+      "category": "Green Finance",
+      "region": "US",
+      "timeAgo": "1h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Solar Power World-1797991822104-3",
+      "fetchedAt": "2026-12-23T02:10:22.104Z",
+      "headline": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+      "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) mod",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
+      "searchQuery": "SEG Solar expands U.S. manufacturing with AI-enabl 2026",
+      "category": "Project Commission",
+      "region": "US",
+      "timeAgo": "4h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Solar Power World-1797991822104-4",
+      "fetchedAt": "2026-12-23T02:10:22.104Z",
+      "headline": "Printable solar film breakthrough could unlock new markets",
+      "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional p",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets/",
+      "searchQuery": "Printable solar film breakthrough could unlock new 2026",
+      "category": "Solar Tech",
+      "region": "Global",
+      "timeAgo": "2d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "PV Magazine-1797954562111-1",
       "fetchedAt": "2026-12-22T15:49:22.111Z",
       "headline": "Global database tracks nearly 5,000 battery storage projects",
@@ -358,20 +400,6 @@
       "category": "Policy Update",
       "region": "US",
       "timeAgo": "This week",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1797808950629-3",
-      "fetchedAt": "2026-12-20T23:22:30.629Z",
-      "headline": "Printable solar film breakthrough could unlock new markets",
-      "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional p",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets/",
-      "searchQuery": "Printable solar film breakthrough could unlock new 2026",
-      "category": "Solar Tech",
-      "region": "Global",
-      "timeAgo": "2h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
