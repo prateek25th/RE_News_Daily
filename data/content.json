@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T22:55:21.401Z",
-  "nextUpdateAt": "2026-12-25T00:55:21.401Z",
-  "today": "Thursday, 24 December 2026",
+  "generatedAt": "2026-12-25T05:57:29.674Z",
+  "nextUpdateAt": "2026-12-25T07:57:29.674Z",
+  "today": "Friday, 25 December 2026",
   "stats": {
     "industryTotal": 23,
-    "techTotal": 11,
+    "techTotal": 10,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -334,6 +334,34 @@
   ],
   "tech": [
     {
+      "id": "PV Magazine-1798177650615-4",
+      "fetchedAt": "2026-12-25T05:47:30.615Z",
+      "headline": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+      "summary": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 1",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+      "searchQuery": "3D-printed lithium-ion battery anodes made from wa 2026",
+      "category": "Energy Storage",
+      "region": "Global",
+      "timeAgo": "21h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "PV Magazine-1798177650615-5",
+      "fetchedAt": "2026-12-25T05:47:30.615Z",
+      "headline": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+      "summary": "SunWize Power &#38; Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2 MW to ",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
+      "searchQuery": "SunWize reshores rugged small-format solar modules 2026",
+      "category": "Grid Infrastructure",
+      "region": "US",
+      "timeAgo": "21h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "PV Magazine-1798132861557-5",
       "fetchedAt": "2026-12-24T17:21:01.557Z",
       "headline": "Avalon revives 130 MW green hydrogen project in Spain",
@@ -442,48 +470,6 @@
       "category": "Policy Update",
       "region": "Global",
       "timeAgo": "1h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Electrek-1797991822104-2",
-      "fetchedAt": "2026-12-23T02:10:22.104Z",
-      "headline": "US clean energy investment plans blew past 2025’s total in just 9 months",
-      "summary": "US clean energy companies announced 80% more investment in the first nine months of 2026 than they did in all of 2025. And they’re canceling a lot fewer projects, too. more…",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
-      "searchQuery": "US clean energy investment plans blew past 2025’s  2026",
-      "category": "Green Finance",
-      "region": "US",
-      "timeAgo": "1h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1797991822104-3",
-      "fetchedAt": "2026-12-23T02:10:22.104Z",
-      "headline": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
-      "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) mod",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
-      "searchQuery": "SEG Solar expands U.S. manufacturing with AI-enabl 2026",
-      "category": "Project Commission",
-      "region": "US",
-      "timeAgo": "4h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1797991822104-4",
-      "fetchedAt": "2026-12-23T02:10:22.104Z",
-      "headline": "Printable solar film breakthrough could unlock new markets",
-      "summary": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional p",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets/",
-      "searchQuery": "Printable solar film breakthrough could unlock new 2026",
-      "category": "Solar Tech",
-      "region": "Global",
-      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
