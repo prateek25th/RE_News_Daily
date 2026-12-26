@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-26T13:00:37.238Z",
-  "nextUpdateAt": "2026-12-26T15:00:37.238Z",
+  "generatedAt": "2026-12-26T19:00:04.882Z",
+  "nextUpdateAt": "2026-12-26T21:00:04.882Z",
   "today": "Saturday, 26 December 2026",
   "stats": {
     "industryTotal": 6,
-    "techTotal": 7,
+    "techTotal": 8,
     "learnTotal": 6,
     "windowHours": 48
   },
   "industry": [
     {
-      "id": "Mercom India-1798132590502-0",
-      "fetchedAt": "2026-12-24T17:16:30.502Z",
+      "id": "Mercom India-1798310857265-0",
+      "fetchedAt": "2026-12-26T18:47:37.265Z",
       "headline": "PM Surya Ghar Reaches 7.5 Million Homes, 32,507 in a Single Day",
       "summary": "The PM Surya Ghar: Muft Bijli Yojana solarized a record 32,507 homes in a single day on December 17, 2026. The total number of households covered under the program reached 7.54 million as of December 24, 2026.",
       "source": "Mercom India",
@@ -19,13 +19,13 @@
       "searchQuery": "PM Surya Ghar Reaches 7.5 Million Homes, 32,507 in 2026",
       "category": "Rooftop Solar",
       "region": "Global",
-      "timeAgo": "Just now",
+      "timeAgo": "1d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     },
     {
-      "id": "Mercom India-1798132590503-1",
-      "fetchedAt": "2026-12-24T17:16:30.503Z",
+      "id": "Mercom India-1798310857266-1",
+      "fetchedAt": "2026-12-26T18:47:37.266Z",
       "headline": "Fujiyama Commissions 500 MWh Battery Manufacturing Facility in Uttar Pradesh",
       "summary": "Listen to this article Solar energy solutions provider Fujiyama Power Systems has commissioned a 500 MWh tubular battery manufacturing facility in Hathras, Uttar Pradesh. The Hathras facility",
       "source": "Mercom India",
@@ -33,13 +33,13 @@
       "searchQuery": "Fujiyama Commissions 500 MWh Battery Manufacturing 2026",
       "category": "Project Commission",
       "region": "Global",
-      "timeAgo": "Just now",
+      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     },
     {
-      "id": "Mercom India-1798132590503-2",
-      "fetchedAt": "2026-12-24T17:16:30.503Z",
+      "id": "Mercom India-1798310857266-2",
+      "fetchedAt": "2026-12-26T18:47:37.266Z",
       "headline": "Juno Joule Secures $32 Million Grant from Germany for Green Hydrogen Project",
       "summary": "Juno Joule Europe has secured a non-repayable capital investment grant of up to €29.97 million (~$32.05 million) from Germany&#8217;s Federal Ministry for Economic Affairs and Energy (BMWE) for a green hydrogen project at the Pudimadaka Green Hydroge",
       "source": "Mercom India",
@@ -47,13 +47,13 @@
       "searchQuery": "Juno Joule Secures $32 Million Grant from Germany  2026",
       "category": "Green Hydrogen",
       "region": "Europe",
-      "timeAgo": "Just now",
+      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     },
     {
-      "id": "Mercom India-1798132590503-3",
-      "fetchedAt": "2026-12-24T17:16:30.503Z",
+      "id": "Mercom India-1798310857266-3",
+      "fetchedAt": "2026-12-26T18:47:37.266Z",
       "headline": "Maharashtra’s Renewable Energy Goals Get Regulatory Push from MERC",
       "summary": "The Maharashtra Electricity Regulatory Commission (MERC) has notified seven renewable energy-related regulations covering open access, grid connectivity, rooftop solar, battery energy storage systems, grid operations, renewable purchase obligations, ",
       "source": "Mercom India",
@@ -61,13 +61,13 @@
       "searchQuery": "Maharashtra’s Renewable Energy Goals Get Regulator 2026",
       "category": "Policy Update",
       "region": "India",
-      "timeAgo": "Just now",
+      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     },
     {
-      "id": "Mercom India-1798132590503-4",
-      "fetchedAt": "2026-12-24T17:16:30.503Z",
+      "id": "Mercom India-1798310857266-4",
+      "fetchedAt": "2026-12-26T18:47:37.266Z",
       "headline": "Stronger Distribution Networks Key to India’s Solar Market Growth",
       "summary": "India’s renewable energy industry representatives have emphasized the need for stronger local distribution networks, accessible technical support, and customized engineering to help solar and clean energy companies address evolving customer requireme",
       "source": "Mercom India",
@@ -75,13 +75,13 @@
       "searchQuery": "Stronger Distribution Networks Key to India’s Sola 2026",
       "category": "Policy Update",
       "region": "India",
-      "timeAgo": "32m ago",
+      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     },
     {
-      "id": "Mercom India-1798132590503-5",
-      "fetchedAt": "2026-12-24T17:16:30.503Z",
+      "id": "Mercom India-1798310857267-5",
+      "fetchedAt": "2026-12-26T18:47:37.267Z",
       "headline": "NLC India Invites Bids for Battery Storage Project in Haryana",
       "summary": "NLC India has invited bids for the development of a standalone battery energy storage system, on behalf of its wholly owned subsidiary NLC India Renewables, in Haryana.",
       "source": "Mercom India",
@@ -89,12 +89,40 @@
       "searchQuery": "NLC India Invites Bids for Battery Storage Project 2026",
       "category": "Solar Tender",
       "region": "India",
-      "timeAgo": "34m ago",
+      "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
   ],
   "tech": [
+    {
+      "id": "PV Magazine-1798311007433-1",
+      "fetchedAt": "2026-12-26T18:50:07.433Z",
+      "headline": "Avalon revives 130 MW green hydrogen project in Spain",
+      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 M",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+      "searchQuery": "Avalon revives 130 MW green hydrogen project in Sp 2026",
+      "category": "Project Commission",
+      "region": "Europe",
+      "timeAgo": "2d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Solar Power World-1798311007433-5",
+      "fetchedAt": "2026-12-26T18:50:07.433Z",
+      "headline": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+      "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) mod",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
+      "searchQuery": "SEG Solar expands U.S. manufacturing with AI-enabl 2026",
+      "category": "Project Commission",
+      "region": "US",
+      "timeAgo": "3d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "CleanTechnica-1798289542157-0",
       "fetchedAt": "2026-12-26T12:52:22.157Z",
@@ -176,20 +204,6 @@
       "category": "Grid Infrastructure",
       "region": "US",
       "timeAgo": "21h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1798132861557-5",
-      "fetchedAt": "2026-12-24T17:21:01.557Z",
-      "headline": "Avalon revives 130 MW green hydrogen project in Spain",
-      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 M",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
-      "searchQuery": "Avalon revives 130 MW green hydrogen project in Sp 2026",
-      "category": "Project Commission",
-      "region": "Europe",
-      "timeAgo": "6h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
