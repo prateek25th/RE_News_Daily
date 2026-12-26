@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T00:02:50.526Z",
-  "nextUpdateAt": "2026-12-26T02:02:50.526Z",
-  "today": "Friday, 25 December 2026",
+  "generatedAt": "2026-12-26T05:45:29.163Z",
+  "nextUpdateAt": "2026-12-26T07:45:29.163Z",
+  "today": "Saturday, 26 December 2026",
   "stats": {
     "industryTotal": 12,
-    "techTotal": 8,
+    "techTotal": 7,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -274,20 +274,6 @@
       "category": "Policy Update",
       "region": "Asia",
       "timeAgo": "18m ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "CleanTechnica-1798071317527-3",
-      "fetchedAt": "2026-12-24T00:15:17.527Z",
-      "headline": "RadianX&#8217;s New Lumacore Solar Panel Outperforms Leading Conventional Panel in All Kinds of Light",
-      "summary": "In field testing, RadianX&#8217;s AlphaGlass™ perovskite panel harvests 61% more energy from the same active area than a market-leading camera solar panel when facing away from the sun and 16% more in direct sun. REDWOOD CITY, California — RadianX ye",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/radianxs-new-lumacore-solar-panel-outperforms-leading-conventional-panel-in-all-kinds-of-light/",
-      "searchQuery": "RadianX&#8217;s New Lumacore Solar Panel Outperfor 2026",
-      "category": "Policy Update",
-      "region": "US",
-      "timeAgo": "7h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
