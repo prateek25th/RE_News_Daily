@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T19:06:45.234Z",
-  "nextUpdateAt": "2026-12-27T21:06:45.234Z",
+  "generatedAt": "2026-12-27T23:53:25.137Z",
+  "nextUpdateAt": "2026-12-28T01:53:25.137Z",
   "today": "Sunday, 27 December 2026",
   "stats": {
     "industryTotal": 6,
-    "techTotal": 9,
+    "techTotal": 8,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -203,20 +203,6 @@
       "searchQuery": "&#8216;We came up with the recipe for the perfect  2026",
       "category": "Policy Update",
       "region": "Asia",
-      "timeAgo": "2d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "CleanTechnica-1798227926044-1",
-      "fetchedAt": "2026-12-25T19:45:26.044Z",
-      "headline": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
-      "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest rese",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
-      "searchQuery": "Power Roll’s Lightweight, Flexible Film—Made in a  2026",
-      "category": "Solar Tech",
-      "region": "Global",
       "timeAgo": "2d ago",
       "validity": 9,
       "validityReason": "Real article from publication"
