@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T13:12:30.295Z",
-  "nextUpdateAt": "2026-12-27T15:12:30.295Z",
+  "generatedAt": "2026-12-27T19:06:45.234Z",
+  "nextUpdateAt": "2026-12-27T21:06:45.234Z",
   "today": "Sunday, 27 December 2026",
   "stats": {
     "industryTotal": 6,
-    "techTotal": 8,
+    "techTotal": 9,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -95,6 +95,34 @@
     }
   ],
   "tech": [
+    {
+      "id": "PV Magazine-1798397716678-0",
+      "fetchedAt": "2026-12-27T18:55:16.678Z",
+      "headline": "Agrivoltaic system increases grape production at Spanish vineyard",
+      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape comp",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+      "searchQuery": "Agrivoltaic system increases grape production at S 2026",
+      "category": "Manufacturing",
+      "region": "Europe",
+      "timeAgo": "2d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "Electrek-1798397716678-5",
+      "fetchedAt": "2026-12-27T18:55:16.678Z",
+      "headline": "BYD is bringing 1,500 kW flash charging to China&#8217;s coldest highways",
+      "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+      "searchQuery": "BYD is bringing 1,500 kW flash charging to China&# 2026",
+      "category": "Policy Update",
+      "region": "Asia",
+      "timeAgo": "2h ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "PV Magazine-1798376658997-3",
       "fetchedAt": "2026-12-27T13:04:18.997Z",
@@ -190,20 +218,6 @@
       "category": "Solar Tech",
       "region": "Global",
       "timeAgo": "2d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1798205826782-2",
-      "fetchedAt": "2026-12-25T13:37:06.782Z",
-      "headline": "Agrivoltaic system increases grape production at Spanish vineyard",
-      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape comp",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
-      "searchQuery": "Agrivoltaic system increases grape production at S 2026",
-      "category": "Manufacturing",
-      "region": "Europe",
-      "timeAgo": "5h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
