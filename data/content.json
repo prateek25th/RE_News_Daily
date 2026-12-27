@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T05:35:48.517Z",
-  "nextUpdateAt": "2026-12-27T07:35:48.517Z",
+  "generatedAt": "2026-12-27T13:12:30.295Z",
+  "nextUpdateAt": "2026-12-27T15:12:30.295Z",
   "today": "Sunday, 27 December 2026",
   "stats": {
     "industryTotal": 6,
@@ -96,6 +96,34 @@
   ],
   "tech": [
     {
+      "id": "PV Magazine-1798376658997-3",
+      "fetchedAt": "2026-12-27T13:04:18.997Z",
+      "headline": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+      "summary": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 1",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+      "searchQuery": "3D-printed lithium-ion battery anodes made from wa 2026",
+      "category": "Energy Storage",
+      "region": "Global",
+      "timeAgo": "3d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
+      "id": "PV Magazine-1798376658997-4",
+      "fetchedAt": "2026-12-27T13:04:18.997Z",
+      "headline": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+      "summary": "SunWize Power &#38; Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2 MW to ",
+      "source": "PV Magazine",
+      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
+      "searchQuery": "SunWize reshores rugged small-format solar modules 2026",
+      "category": "Grid Infrastructure",
+      "region": "US",
+      "timeAgo": "3d ago",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "PV Magazine-1798311007433-1",
       "fetchedAt": "2026-12-26T18:50:07.433Z",
       "headline": "Avalon revives 130 MW green hydrogen project in Spain",
@@ -176,34 +204,6 @@
       "category": "Manufacturing",
       "region": "Europe",
       "timeAgo": "5h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1798177650615-4",
-      "fetchedAt": "2026-12-25T05:47:30.615Z",
-      "headline": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
-      "summary": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 1",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
-      "searchQuery": "3D-printed lithium-ion battery anodes made from wa 2026",
-      "category": "Energy Storage",
-      "region": "Global",
-      "timeAgo": "21h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1798177650615-5",
-      "fetchedAt": "2026-12-25T05:47:30.615Z",
-      "headline": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
-      "summary": "SunWize Power &#38; Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2 MW to ",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
-      "searchQuery": "SunWize reshores rugged small-format solar modules 2026",
-      "category": "Grid Infrastructure",
-      "region": "US",
-      "timeAgo": "21h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
