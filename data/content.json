@@ -1,14 +1,28 @@
 {
-  "generatedAt": "2026-12-27T23:53:25.137Z",
-  "nextUpdateAt": "2026-12-28T01:53:25.137Z",
-  "today": "Sunday, 27 December 2026",
+  "generatedAt": "2026-12-28T06:09:01.897Z",
+  "nextUpdateAt": "2026-12-28T08:09:01.897Z",
+  "today": "Monday, 28 December 2026",
   "stats": {
-    "industryTotal": 6,
+    "industryTotal": 7,
     "techTotal": 8,
     "learnTotal": 6,
     "windowHours": 48
   },
   "industry": [
+    {
+      "id": "Mercom India-1798437490416-0",
+      "fetchedAt": "2026-12-28T05:58:10.416Z",
+      "headline": "India’s Top Battery Energy Storage Tenders in 2026 [Infographics]",
+      "summary": "India’s expanding renewable energy capacity and evolving electricity demand patterns are driving the adoption of battery energy storage systems (BESS). The increasing penetration of solar and wind power has underscored the need for flexible energy in",
+      "source": "Mercom India",
+      "url": "https://www.mercomindia.com/indias-top-battery-energy-storage-tenders-in-2026-infographics",
+      "searchQuery": "India’s Top Battery Energy Storage Tenders in 2026 2026",
+      "category": "Solar Tender",
+      "region": "India",
+      "timeAgo": "Just now",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Mercom India-1798310857265-0",
       "fetchedAt": "2026-12-26T18:47:37.265Z",
