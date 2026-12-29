@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T18:05:46.377Z",
-  "nextUpdateAt": "2026-12-29T20:05:46.377Z",
+  "generatedAt": "2026-12-29T23:34:10.541Z",
+  "nextUpdateAt": "2026-12-30T01:34:10.541Z",
   "today": "Tuesday, 29 December 2026",
   "stats": {
     "industryTotal": 19,
-    "techTotal": 15,
+    "techTotal": 13,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -456,34 +456,6 @@
       "category": "Policy Update",
       "region": "US",
       "timeAgo": "8h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "PV Magazine-1798397716678-0",
-      "fetchedAt": "2026-12-27T18:55:16.678Z",
-      "headline": "Agrivoltaic system increases grape production at Spanish vineyard",
-      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape comp",
-      "source": "PV Magazine",
-      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
-      "searchQuery": "Agrivoltaic system increases grape production at S 2026",
-      "category": "Manufacturing",
-      "region": "Europe",
-      "timeAgo": "2d ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Electrek-1798397716678-5",
-      "fetchedAt": "2026-12-27T18:55:16.678Z",
-      "headline": "BYD is bringing 1,500 kW flash charging to China&#8217;s coldest highways",
-      "summary": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
-      "searchQuery": "BYD is bringing 1,500 kW flash charging to China&# 2026",
-      "category": "Policy Update",
-      "region": "Asia",
-      "timeAgo": "2h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
     }
