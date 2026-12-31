@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T22:12:30.558Z",
-  "nextUpdateAt": "2026-12-31T00:12:30.558Z",
-  "today": "Wednesday, 30 December 2026",
+  "generatedAt": "2026-12-31T02:35:18.481Z",
+  "nextUpdateAt": "2026-12-31T04:35:18.481Z",
+  "today": "Thursday, 31 December 2026",
   "stats": {
     "industryTotal": 23,
     "techTotal": 14,
@@ -334,6 +334,20 @@
   ],
   "tech": [
     {
+      "id": "Solar Power World-1798684190327-5",
+      "fetchedAt": "2026-12-31T02:29:50.327Z",
+      "headline": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+      "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) mod",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
+      "searchQuery": "SEG Solar expands U.S. manufacturing with AI-enabl 2026",
+      "category": "Project Commission",
+      "region": "US",
+      "timeAgo": "This week",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
+    {
       "id": "CleanTechnica-1798639577870-0",
       "fetchedAt": "2026-12-30T14:06:17.870Z",
       "headline": "10 Years as a One-Car Family: Saving Thousands in Atlanta with E-bikes, Public Transit, &#038; EVs",
@@ -511,20 +525,6 @@
       "searchQuery": "Power models may underestimate losses in bifacial  2026",
       "category": "Policy Update",
       "region": "Europe",
-      "timeAgo": "1h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "CleanTechnica-1798508937241-0",
-      "fetchedAt": "2026-12-29T01:48:57.241Z",
-      "headline": "Envision Energy Partners with DHL to Strengthen Wind O&#038;M Supply Chain Capabilities in Türkiye",
-      "summary": "ISTANBUL, Turkiye — Envision Energy, a global leader in green technology, has announced a strategic partnership with DHL to strengthen its local operations and maintenance (O&#38;M) supply chain for wind farms in Türkiye. The cooperation will explore",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/",
-      "searchQuery": "Envision Energy Partners with DHL to Strengthen Wi 2026",
-      "category": "Policy Update",
-      "region": "Global",
       "timeAgo": "1h ago",
       "validity": 9,
       "validityReason": "Real article from publication"
