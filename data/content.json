@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T21:24:44.095Z",
-  "nextUpdateAt": "2027-01-01T23:24:44.095Z",
-  "today": "Friday, 1 January 2027",
+  "generatedAt": "2027-01-02T02:43:16.724Z",
+  "nextUpdateAt": "2027-01-02T04:43:16.724Z",
+  "today": "Saturday, 2 January 2027",
   "stats": {
-    "industryTotal": 12,
+    "industryTotal": 9,
     "techTotal": 10,
     "learnTotal": 6,
     "windowHours": 48
@@ -134,51 +134,23 @@
       "timeAgo": "15m ago",
       "validity": 9,
       "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1798668049135-0",
-      "fetchedAt": "2026-12-30T22:00:49.135Z",
-      "headline": "SECI Invites Bids to Lease Land for Renewable Projects in Maharashtra",
-      "summary": "The Solar Energy Corporation of India (SECI) has invited bids to select a land aggregator to facilitate leasing at least 250 acres of land for renewable energy projects in Maharashtra.",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/seci-invites-bids-to-lease-land-for-renewable-projects-in-maharashtra",
-      "searchQuery": "SECI Invites Bids to Lease Land for Renewable Proj 2026",
-      "category": "Solar Tender",
-      "region": "India",
-      "timeAgo": "2h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1798668049136-1",
-      "fetchedAt": "2026-12-30T22:00:49.136Z",
-      "headline": "Center Sanctions ₹11.77 Billion for 11,864 EV Chargers Under PM E-DRIVE",
-      "summary": "The Ministry of Heavy Industries (MHI) has sanctioned proposals to install 11,864 electric vehicle (EV) public chargers, involving ₹11.77 billion (~$125.76 million), under the PM E-DRIVE program as of December 29, 2026. In addition to 14 states and t",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/center-sanctions-₹11-77-billion-for-11864-ev-chargers-under-pm-e-drive",
-      "searchQuery": "Center Sanctions ₹11.77 Billion for 11,864 EV Char 2026",
-      "category": "EV Technology",
-      "region": "India",
-      "timeAgo": "2h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Mercom India-1798668049136-2",
-      "fetchedAt": "2026-12-30T22:00:49.136Z",
-      "headline": "Uttar Pradesh Issues Guidelines for Bioenergy Project Approvals",
-      "summary": "The Uttar Pradesh New and Renewable Energy Development Agency (UPNEDA) has issued a standard operating procedure for processing applications to establish bioenergy projects under the amended Uttar Pradesh State Bio Energy Policy, 2022.",
-      "source": "Mercom India",
-      "url": "https://www.mercomindia.com/uttar-pradesh-issues-guidelines-for-bioenergy-project-approvals",
-      "searchQuery": "Uttar Pradesh Issues Guidelines for Bioenergy Proj 2026",
-      "category": "Policy Update",
-      "region": "Global",
-      "timeAgo": "2h ago",
-      "validity": 9,
-      "validityReason": "Real article from publication"
     }
   ],
   "tech": [
+    {
+      "id": "Solar Power World-1798857439371-2",
+      "fetchedAt": "2027-01-02T02:37:19.371Z",
+      "headline": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+      "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) mod",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
+      "searchQuery": "SEG Solar expands U.S. manufacturing with AI-enabl 2027",
+      "category": "Project Commission",
+      "region": "US",
+      "timeAgo": "This week",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "PV Magazine-1798838180037-0",
       "fetchedAt": "2027-01-01T21:16:20.037Z",
@@ -301,20 +273,6 @@
       "searchQuery": "Turning a landfill into local clean energy Massach 2026",
       "category": "Project Commission",
       "region": "Global",
-      "timeAgo": "This week",
-      "validity": 9,
-      "validityReason": "Real article from publication"
-    },
-    {
-      "id": "Solar Power World-1798684190327-5",
-      "fetchedAt": "2026-12-31T02:29:50.327Z",
-      "headline": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
-      "summary": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) mod",
-      "source": "Solar Power World",
-      "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
-      "searchQuery": "SEG Solar expands U.S. manufacturing with AI-enabl 2026",
-      "category": "Project Commission",
-      "region": "US",
       "timeAgo": "This week",
       "validity": 9,
       "validityReason": "Real article from publication"
