@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T02:43:16.724Z",
-  "nextUpdateAt": "2027-01-02T04:43:16.724Z",
+  "generatedAt": "2027-01-02T11:24:34.478Z",
+  "nextUpdateAt": "2027-01-02T13:24:34.478Z",
   "today": "Saturday, 2 January 2027",
   "stats": {
     "industryTotal": 9,
-    "techTotal": 10,
+    "techTotal": 11,
     "learnTotal": 6,
     "windowHours": 48
   },
@@ -137,6 +137,20 @@
     }
   ],
   "tech": [
+    {
+      "id": "Solar Power World-1798888819580-5",
+      "fetchedAt": "2027-01-02T11:20:19.580Z",
+      "headline": "intellirent announces DFW headquarters and service center",
+      "summary": "intellirent, a provider of electrical test equipment rentals and managed services, announced its new Dallas-Fort Worth headquarters and corporate service center will open January 1st, 2027. The new facility, located at the intersection of Dallas-Fort",
+      "source": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/2026/12/intellirent-announces-dfw-headquarters-and-service-center/",
+      "searchQuery": "intellirent announces DFW headquarters and service 2027",
+      "category": "Policy Update",
+      "region": "Global",
+      "timeAgo": "This week",
+      "validity": 9,
+      "validityReason": "Real article from publication"
+    },
     {
       "id": "Solar Power World-1798857439371-2",
       "fetchedAt": "2027-01-02T02:37:19.371Z",
